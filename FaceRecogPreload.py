@@ -9,8 +9,8 @@ def load_and_preprocess_images(image_path):
     resized_img = cv2.resize(gray_img, (150, 150))
     return resized_img.flatten()
 
-def preprocess_dataset(images.zip):
-    image_files = os.listdir(images.zip)
+def preprocess_dataset(images_path):
+    image_files = os.listdir(images_path)
 
     face_images = np.array([load_and_preprocess_images(os.path.join(images_path, image_file)) for image_file in image_files])
 
